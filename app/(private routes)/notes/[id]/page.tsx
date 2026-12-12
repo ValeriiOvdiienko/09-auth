@@ -7,7 +7,6 @@ import type { Metadata } from "next";
 //
 import { fetchNoteById } from "@/lib/api/serverApi";
 import NoteDetailsClient from "@/app/(private routes)/notes/[id]/NoteDetails.client";
-export const instant = false;
 type Props = {
   params: Promise<{ id: string }>;
 };
