@@ -7,7 +7,7 @@ import {
 import { fetchNoteById } from "@/lib/api/serverApi";
 import NotePreviewClient from "@/app/@modal/(.)notes/[id]/NotePreview.client";
 import { Metadata } from "next";
-export const instant = false;
+
 type Props = {
   params: Promise<{ id: string }>;
 };
